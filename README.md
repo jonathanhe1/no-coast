@@ -3,7 +3,7 @@
 
 Choose from **120 workouts** and **seven four-week plans**, or ride at a fixed wattage. In ERG mode, your Bluetooth smart trainer adjusts resistance to match each interval’s target. Ride offline without an account or subscription.
 
-**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.3.0 preview · macOS 14 or later · Apple silicon and Intel
+**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.3.1 preview · macOS 14 or later · Apple silicon and Intel
 
 ## Install the preview
 
@@ -21,12 +21,12 @@ Open the disk image, drag **No Coast** to **Applications** and open it there. Th
 
 Without a trainer, choose **Preview**. It simulates power and cadence without saving a ride or advancing your plan.
 
-1. **Connect trainer.** Close other apps controlling the trainer, pedal to wake it, allow Bluetooth and select your trainer.
-2. **Run trainer check.** Pedal steadily for two minutes at 60 → 80 → 100 → 60 W. Look for **Power followed both steps** and confirmation that ERG ended.
-3. **Set FTP.** Enter your functional threshold power in watts. At 200 W FTP, a 70% interval calls for 140 W. Unsure of yours? Try **Ride at fixed watts** or the **FTP ramp test**.
-4. **Choose a workout.** Filter by length, zone, level or type, then select **Start workout**. Three beeps count down to the next interval. Press **↑ / ↓** to adjust the effort or **M** for compact controls.
+1. **Connect Trainer.** Close other apps controlling the trainer, pedal to wake it, allow Bluetooth and select your trainer.
+2. **Run Trainer Check.** Pedal steadily for two minutes at 60 → 80 → 100 → 60 W. Look for **Power followed both steps** and confirmation that ERG ended.
+3. **Set FTP.** Enter your functional threshold power in watts. At 200 W FTP, a 70% interval calls for 140 W. Unsure of yours? Try **Ride at Fixed Watts** or the **FTP Ramp Test**.
+4. **Choose a workout.** Filter by length, zone, level or type, then select **Start Workout**. Three beeps count down to the next interval. Press **↑ / ↓** to adjust the effort or **M** for compact controls.
 
-**Ramp test.** After a five-minute warmup, the target rises by 10 W (Light) or 20 W (Standard) every minute. Ride continuously. When you can’t hold your cadence, choose **End test** or stop pedaling. With enough readings, No Coast estimates FTP at 75% of your best measured minute. You choose whether to apply it.
+**Ramp test.** After a five-minute warmup, the target rises by 10 W (Light) or 20 W (Standard) every minute. Ride continuously. When you can’t hold your cadence, choose **End Test** or stop pedaling. With enough readings, No Coast estimates FTP at 75% of your best measured minute. You choose whether to apply it.
 
 **Plans and imports.** Pick a four-week plan and a start date. The ride dates are suggestions. To import your own timed, FTP-based cycling workout, press **⌘O** in **Workouts** and select a `.zwo` file. Timed text cues are skipped.
 
@@ -37,7 +37,7 @@ Without a trainer, choose **Preview**. It simulates power and cadence without sa
 | **Power** and **Target** | Power comes from your trainer. Target is the requested wattage. A dash means no fresh reading. |
 | **Auto-paused** | By default, six consecutive seconds at zero watts pause the ride. Pedal steadily at 50+ rpm for a few seconds. If the timer stays stopped, choose **Resume**. |
 | **Paused** | **Space** pauses or resumes. **Esc** keeps you paused. Resume manually after a deliberate pause, a reconnect, Mac sleep or 15 minutes away. |
-| **Partial** in History | Skipping an interval or choosing **Finish → Finish & save** early saves your work without completing the planned ride. Ride time counts whole active seconds, excluding pauses and skipped time. |
+| **Partial** in History | Skipping an interval or choosing **Finish → Finish & Save** early saves your work without completing the planned ride. Ride time counts whole active seconds, excluding pauses and skipped time. |
 
 You can turn off sounds, auto-pause or auto-resume in **Settings**.
 
@@ -62,10 +62,10 @@ If an upload is uncertain, check Strava before uploading manually. **Disconnect 
 
 No Coast looks for Bluetooth Fitness Machine Service (FTMS) with target power control and power readings. Older KICKRs can also use Wahoo’s Bluetooth control protocol. A power meter alone cannot control resistance. ANT+ and Wi-Fi control are unsupported.
 
-- **Trainer missing.** Check **System Settings → Privacy & Security → Bluetooth**. Cancel a connection to an old trainer, wake yours and choose **Scan for trainers**.
-- **Power appears but resistance stays flat.** Close other trainer apps and end any bike computer session controlling the trainer. Check firmware in the manufacturer’s app, close it, reconnect and repeat **Run trainer check**.
+- **Trainer missing.** Check **System Settings → Privacy & Security → Bluetooth**. Cancel a connection to an old trainer, wake yours and choose **Scan for Trainers**.
+- **Power appears but resistance stays flat.** Close other trainer apps and end any bike computer session controlling the trainer. Check firmware in the manufacturer’s app, close it, reconnect and repeat **Run Trainer Check**.
 - **Resistance feels wrong or ERG release is unconfirmed.** Stop pedaling. Check the trainer before resuming. For a KICKR, see [Wahoo’s connection guide](https://support.wahoofitness.com/hc/en-us/articles/4407140869906-Cannot-connect-KICKR-to-an-app-or-device).
 
-[Report an issue](https://github.com/jonathanhe1/no-coast/issues) with your trainer model, macOS version and the last message in **Trainer → Connection details**. Leave out personal data and credentials.
+[Report an issue](https://github.com/jonathanhe1/no-coast/issues) with your trainer model, macOS version and the last message in **Trainer → Connection Details**. Leave out personal data and credentials.
 
 This repository hosts releases and issue reports. The source code is private.
