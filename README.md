@@ -3,7 +3,7 @@
 
 Choose from **120 workouts** and **seven four-week plans**, or ride at a fixed wattage. In ERG mode, your Bluetooth smart trainer adjusts resistance to match each interval’s target. Ride offline without an account or subscription.
 
-**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.4.1 preview · macOS 14 or later · Apple silicon and Intel
+**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.4.2 preview · macOS 14 or later · Apple silicon and Intel
 
 ## Install the preview
 
@@ -69,6 +69,10 @@ No Coast looks for Bluetooth Fitness Machine Service (FTMS) with target power co
 - **Power appears but resistance stays flat.** Close other trainer apps and end any bike computer session controlling the trainer. Check firmware in the manufacturer’s app, close it, reconnect and repeat **Run Trainer Check**.
 - **Resistance feels wrong or ERG release is unconfirmed.** Stop pedaling. Check the trainer before resuming. For a KICKR, see [Wahoo’s connection guide](https://support.wahoofitness.com/hc/en-us/articles/4407140869906-Cannot-connect-KICKR-to-an-app-or-device).
 
-[Report an issue](https://github.com/jonathanhe1/no-coast/issues) with your trainer model, macOS version and the last message in **Trainer → Connection Details**. Leave out personal data and credentials.
+## Report a Bug
+
+Choose **Help → Report a Bug** or use the button in **Settings**. Your email app opens a draft with the No Coast and macOS versions. Describe what happened, what you expected and how to repeat it. Include the trainer model if relevant. Review it before sending. No ride files, logs or credentials are attached.
+
+If you can’t open the app, [email a bug report](mailto:jonh@hiendaccents.com?subject=No%20Coast%20bug%20report) or [open a public issue](https://github.com/jonathanhe1/no-coast/issues). Leave out personal data and credentials.
 
 This repository hosts releases and issue reports. The source code is private.
