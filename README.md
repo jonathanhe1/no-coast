@@ -3,7 +3,7 @@
 
 Choose from **120 workouts** and **seven four-week plans**, or ride at a fixed wattage. In ERG mode, your Bluetooth smart trainer adjusts resistance to match each interval’s target. Ride offline without an account or subscription.
 
-**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.3.1 preview · macOS 14 or later · Apple silicon and Intel
+**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.4.1 preview · macOS 14 or later · Apple silicon and Intel
 
 ## Install the preview
 
@@ -19,12 +19,14 @@ Open the disk image, drag **No Coast** to **Applications** and open it there. Th
 
 ## Your first ride
 
-Without a trainer, choose **Preview**. It simulates power and cadence without saving a ride or advancing your plan.
+To try a workout without a trainer, choose **Preview**. It simulates power and cadence, skips the countdown sounds and leaves your history and plan unchanged.
 
 1. **Connect Trainer.** Close other apps controlling the trainer, pedal to wake it, allow Bluetooth and select your trainer.
 2. **Run Trainer Check.** Pedal steadily for two minutes at 60 → 80 → 100 → 60 W. Look for **Power followed both steps** and confirmation that ERG ended.
 3. **Set FTP.** Enter your functional threshold power in watts. At 200 W FTP, a 70% interval calls for 140 W. Unsure of yours? Try **Ride at Fixed Watts** or the **FTP Ramp Test**.
 4. **Choose a workout.** Filter by length, zone, level or type, then select **Start Workout**. Three beeps count down to the next interval. Press **↑ / ↓** to adjust the effort or **M** for compact controls.
+
+**Next time.** Wake your trainer and choose **Reconnect Trainer**. To reconnect when the app opens, enable **Reconnect to this trainer when No Coast opens** in the Trainer panel after pairing. You still choose when to start the workout.
 
 **Ramp test.** After a five-minute warmup, the target rises by 10 W (Light) or 20 W (Standard) every minute. Ride continuously. When you can’t hold your cadence, choose **End Test** or stop pedaling. With enough readings, No Coast estimates FTP at 75% of your best measured minute. You choose whether to apply it.
 
@@ -35,11 +37,12 @@ Without a trainer, choose **Preview**. It simulates power and cadence without sa
 | What you see | What it means |
 | --- | --- |
 | **Power** and **Target** | Power comes from your trainer. Target is the requested wattage. A dash means no fresh reading. |
+| **Power data stopped** | More than seven seconds without power pauses the workout, even with auto-pause off. Stop pedaling, check the trainer, reconnect and choose **Resume** when ready. |
 | **Auto-paused** | By default, six consecutive seconds at zero watts pause the ride. Pedal steadily at 50+ rpm for a few seconds. If the timer stays stopped, choose **Resume**. |
 | **Paused** | **Space** pauses or resumes. **Esc** keeps you paused. Resume manually after a deliberate pause, a reconnect, Mac sleep or 15 minutes away. |
 | **Partial** in History | Skipping an interval or choosing **Finish → Finish & Save** early saves your work without completing the planned ride. Ride time counts whole active seconds, excluding pauses and skipped time. |
 
-You can turn off sounds, auto-pause or auto-resume in **Settings**.
+**Settings → Appearance** switches between Dark and Light. The mini bar follows your choice. The solid line always shows measured power during a real ride. The dashed line shows the target. You can also turn off sounds, auto-pause or auto-resume in **Settings**.
 
 ## Ride files and Strava
 
