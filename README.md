@@ -3,7 +3,7 @@
 
 Choose from **120 workouts** and **seven four-week plans**, or ride at a fixed wattage. In ERG mode, your Bluetooth smart trainer adjusts resistance to match each interval’s target. Ride offline without an account or subscription.
 
-**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.5.0 preview · macOS 14 or later · Apple silicon and Intel
+**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.5.1 preview · macOS 14 or later · Apple silicon and Intel
 
 ## Install the preview
 
@@ -48,6 +48,12 @@ To try a workout without a trainer, choose **Preview**. It simulates power and c
 **Settings → Appearance** switches between Dark and Light. The mini bar follows your choice. The solid line always shows measured power during a real ride. The dashed line shows the target. You can also turn off sounds, auto-pause or auto-resume in **Settings**.
 
 **Workout Results** compares the ride with the most recent saved attempt at that workout. **On Target** shows the share of measured seconds within 5% of the live target. **Planned Work** compares measured power with the workout at the original intensity, up to the prescribed watts each second. Skipped and unfinished seconds earn no credit. Missing readings can widen the result into a range. Added recovery counts toward ride time and total work, but stays out of both scores.
+
+## Calories and work
+
+**Est. Calories** uses the planned power and duration before a ride. During a ride, the full window and Mini Bar show a running estimate from measured power. Your results and **History** use the same readings. Pauses and skipped time add nothing. A long gap in power data can make the estimate low.
+
+**Why do the numbers match?** Work in kilojoules (kJ) measures energy at the pedals. Your body also uses energy that becomes heat. The [cycling rule of thumb](https://www.trainerroad.com/kj-to-calories-calculator) is about one food calorie (kcal) per kJ of work. For example, an hour at 200 W produces 720 kJ, or roughly 720 kcal. Individual efficiency varies.
 
 ## Ride files and Strava
 
