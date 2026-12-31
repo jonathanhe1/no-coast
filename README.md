@@ -1,9 +1,9 @@
-<!-- No Coast | 2026-12-29 | Public preview and rider guide -->
+<!-- No Coast | 2026-12-30 | Public preview and rider guide -->
 # No Coast
 
 Choose from **120 workouts** and **seven four-week plans**, or ride at a fixed wattage. In ERG mode, your Bluetooth smart trainer adjusts resistance to match each interval’s target. Ride offline without an account or subscription.
 
-**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.4.2 preview · macOS 14 or later · Apple silicon and Intel
+**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.4.3 preview · macOS 14 or later · Apple silicon and Intel
 
 ## Install the preview
 
@@ -38,8 +38,8 @@ To try a workout without a trainer, choose **Preview**. It simulates power and c
 | --- | --- |
 | **Power** and **Target** | Power comes from your trainer. Target is the requested wattage. A dash means no fresh reading. |
 | **Power data stopped** | More than seven seconds without power pauses the workout, even with auto-pause off. Stop pedaling, check the trainer, reconnect and choose **Resume** when ready. |
-| **Auto-paused** | By default, six consecutive seconds at zero watts pause the ride. Pedal steadily at 50+ rpm for a few seconds. If the timer stays stopped, choose **Resume**. |
-| **Paused** | **Space** pauses or resumes. **Esc** keeps you paused. Resume manually after a deliberate pause, a reconnect, Mac sleep or 15 minutes away. |
+| **Auto-paused** | By default, six consecutive seconds at zero watts pause the ride. Even at the start, pedal at 50+ rpm for about three seconds to resume. If the timer stays stopped, choose **Resume**. |
+| **Paused** | After **Pause** or **Space**, stop pedaling, then spin steadily for about three seconds. Press **Esc** or choose **Stay Paused** to keep the timer stopped. Use **Space** or **Resume** to unlock it, or after a reconnect, Mac sleep or 15 minutes away. |
 | **Partial** in History | Skipping an interval or choosing **Finish → Finish & Save** early saves your work without completing the planned ride. Ride time counts whole active seconds, excluding pauses and skipped time. |
 
 **Settings → Appearance** switches between Dark and Light. The mini bar follows your choice. The solid line always shows measured power during a real ride. The dashed line shows the target. You can also turn off sounds, auto-pause or auto-resume in **Settings**.
