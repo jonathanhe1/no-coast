@@ -3,13 +3,13 @@
 
 Choose from **120 workouts** and **seven four-week plans**, or ride at a fixed wattage. In ERG mode, your Bluetooth smart trainer adjusts resistance to match each interval’s target. Ride offline without an account or subscription.
 
-**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.4.3 preview · macOS 14 or later · Apple silicon and Intel
+**[Download No Coast for Mac](https://github.com/jonathanhe1/no-coast/releases/latest/download/No-Coast.dmg)** · v1.5.0 preview · macOS 14 or later · Apple silicon and Intel
 
 ## Install the preview
 
 Open the disk image, drag **No Coast** to **Applications** and open it there. This preview has no Developer ID signature or Apple notarization. If macOS can’t verify it, follow [Apple’s guidance](https://support.apple.com/en-us/102445). Use **System Settings → Privacy & Security → Open Anyway** only if you trust the download and are sure it hasn’t been altered.
 
-**Trainer compatibility.** An earlier build was tested on one Wahoo KICKR of unknown generation. The ramp test, automatic restart and other trainer configurations have only been tested in simulation. Run the two-minute trainer check before your first workout.
+**Trainer compatibility.** An earlier build was tested on one Wahoo KICKR of unknown generation. The ramp test, automatic restart, recovery control and other trainer configurations have only been tested in simulation. Run the two-minute trainer check before your first workout.
 
 ![No Coast ride view with simulated power, the next interval and a workout chart](ride.png)
 
@@ -32,6 +32,8 @@ To try a workout without a trainer, choose **Preview**. It simulates power and c
 
 **Plans and imports.** Pick a four-week plan and a start date. The ride dates are suggestions. To import your own timed, FTP-based cycling workout, press **⌘O** in **Workouts** and select a `.zwo` file. Timed text cues are skipped.
 
+**Alternatives.** Open a workout and choose **Alternatives** to see shorter, longer, easier or same-duration rides in the same training zone when available. For example, swap the hour-long Sweet spot 2 × 14 for the 45-minute Sweet spot 2 × 12. If a plan date appears, only that day changes. Choose **Restore** before finishing the ride to undo the swap.
+
 ## Ride controls and results
 
 | What you see | What it means |
@@ -40,9 +42,12 @@ To try a workout without a trainer, choose **Preview**. It simulates power and c
 | **Power data stopped** | More than seven seconds without power pauses the workout, even with auto-pause off. Stop pedaling, check the trainer, reconnect and choose **Resume** when ready. |
 | **Auto-paused** | By default, six consecutive seconds at zero watts pause the ride. Even at the start, pedal at 50+ rpm for about three seconds to resume. If the timer stays stopped, choose **Resume**. |
 | **Paused** | After **Pause** or **Space**, stop pedaling, then spin steadily for about three seconds. Press **Esc** or choose **Stay Paused** to keep the timer stopped. Use **Space** or **Resume** to unlock it, or after a reconnect, Mac sleep or 15 minutes away. |
+| **Recover 60s** | Press **R** or use the button in either view to add a minute of easy spinning. Choose **End Recovery** or press **→** to return early. Your interval resumes where you left off. Resistance builds gradually as you pedal. Trainer checks and ramp tests have fixed schedules. |
 | **Partial** in History | Skipping an interval or choosing **Finish → Finish & Save** early saves your work without completing the planned ride. Ride time counts whole active seconds, excluding pauses and skipped time. |
 
 **Settings → Appearance** switches between Dark and Light. The mini bar follows your choice. The solid line always shows measured power during a real ride. The dashed line shows the target. You can also turn off sounds, auto-pause or auto-resume in **Settings**.
+
+**Workout Results** compares the ride with the most recent saved attempt at that workout. **On Target** shows the share of measured seconds within 5% of the live target. **Planned Work** compares measured power with the workout at the original intensity, up to the prescribed watts each second. Skipped and unfinished seconds earn no credit. Missing readings can widen the result into a range. Added recovery counts toward ride time and total work, but stays out of both scores.
 
 ## Ride files and Strava
 
